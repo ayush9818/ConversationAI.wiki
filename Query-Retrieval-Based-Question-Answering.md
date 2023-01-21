@@ -17,5 +17,9 @@ For generating synthetic, a T5 Transformer has been used to generate 5 queries p
 ### Model Finetuning
 The distilbert model is finetuned using the queries generated above.
 
+# Code and Documentation
+* [Code Link](https://github.com/ayush9818/ConversationAI/tree/main/query_retrieval)
+* [Documentation Link](https://github.com/ayush9818/ConversationAI/blob/main/query_retrieval/docs.md)
+
 
 
